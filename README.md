@@ -14,7 +14,3 @@ Proyek ini mengimplementasikan alur kerja *Machine Learning* untuk mengklasifika
 | **Support Vector Machine (SVM)** | 77,85% | 74,03% | 0,60 | 0,796 |
 | **Logistic Regression** | **78,66%** | 70,78% | 0,55 | 0,813 |
 
-## Cara Menjalankan Program
-1. Pastikan Python dan pustaka yang dibutuhkan sudah terinstal:
-   ```bash
-   pip install -r requirements.txt
